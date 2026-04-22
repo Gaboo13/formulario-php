@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario</title>
+      <link rel="stylesheet" href="CSS/style.css">
+  </head>
+  <body>
+    <h1>Formulario de peticion</h1>
+    <form action="PHP/guardado.php" method="post">
+      <div class="formulario">
+        <label>nombre</label>
+        <input type="text" name="nombre" placeholder="Escribe tu nombre" required />
+
+        <label>correo</label>
+        <input type="email" name="correo" placeholder="example@gmail.com" required />
+
+        <label>telefono</label>
+        <input type="tel" name="telefono" placeholder="Numero de telefono" required />
+
+        <label>peticion</label>
+        <textarea name="peticion" required></textarea>
+
+        <label>fecha (UTC)</label>
+        <input type="datetime-local" id="fecha" name="fecha" readonly />
+
+        <input type="submit" value="Enviar" class="boton" />
+      </div>
+    </form>
+
+    <script src="JAVASCRIPT/script.js"></script>
+  </body>
+</html>
